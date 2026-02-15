@@ -188,8 +188,14 @@ details[open] summary {
   align-items: center;
 }
 
+main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .w {
-  max-width: 640px;
+  max-width: 80%;
   margin: 0 auto;
   padding: 4rem 2rem;
 }
@@ -197,3 +203,14 @@ details[open] summary {
 .toc {
   padding: 1rem;
 }
+
+.site-footer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  left: 0;
+}
+
